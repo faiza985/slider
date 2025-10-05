@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Carousel</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            background-color: cadetblue;
+
+        }
+
+        h1 {
+            text-align: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-decoration: underline;
+            text-transform: capitalize;
+        }
+        .carousel-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 300px;
+        }
+        .myslides {
+            display: none;
+            max-height: 100%;
+            max-width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>My favorite places</h1>
+    <div class="carousel-container">
+        <img class="myslides" src="Twitter header.jpeg" height="300" width="980" alt="Slide 1">
+        <img class="myslides" src="bb375c74-0635-4a71-ad72-aecdd6ff9cb7.jpeg" height="300" width="980" alt="Slide 1">
+        <img class="myslides" src="214dd869-9cdc-4389-855b-1ad506e3da3a.jpeg" height="300" width="980" alt="Slide 1">
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
